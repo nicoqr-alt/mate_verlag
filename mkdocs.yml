@@ -1,0 +1,22 @@
+site_name: Mate Verlag
+site_url: https://nicoqr-alt.github.io/mate-verlag/
+
+theme:
+ name: material
+ features:
+  -navigation.tabs
+  -navigation.sections
+  -toc.integrate
+ nav:
+   -Inicio: index.md
+   -Catálogo: catalogo.md
+   -Series:
+    -Visión general: series/index.md
+    -Cuadernos de olimpiada: cuadernos-olimpiadas.md
+    -Papirhos: papirhos.md
+    -Temas de matemáticas para bachillerato: temas-bachillerato.md
+   -Autores:
+    -Lista de autores: autores/index.md
+    -R. Bulajich: autores/radmila-bulajich-manfrino.md
+    -J. Gómez: autores/jose-gomez-ortega.md
+    -R. Valdez: autores/rogelio-valdez.md
